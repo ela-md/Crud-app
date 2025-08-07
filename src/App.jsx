@@ -1,0 +1,31 @@
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import './App.css'
+import Home from './pages/home/Home'
+import About from './pages/about/About'
+import AddArticle from './pages/addArticle/AddArticle'
+import EditArticle from './pages/editArticle/EditArticle'
+import Article from './pages/article/Article'
+import Articles from './pages/articles/Articles'
+
+
+function App() {
+
+
+  return (
+  <BrowserRouter>
+    <Routes>
+      
+      <Route path='/' element={<Home/>} />
+       <Route path='/about' element={<About/>} />
+       <Route path='/add-article' element={<AddArticle/>} />
+       <Route path='/article/:articleId' element={<Article/>} />
+       <Route path='/edit-article/:articleId' element={<EditArticle/>} />
+       <Route path='/articles' element={<Articles/>} />
+     
+    </Routes>
+  </BrowserRouter>
+  )
+}
+
+export default App

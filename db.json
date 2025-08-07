@@ -1,0 +1,76 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "image": "https://dl.next1code.ir/images/react/article1.webp",
+      "title": "First Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Jane Rogers",
+      "category": "Artificial Intelligence",
+      "readingTime": "95"
+    },
+    {
+      "id": "2",
+      "image": "https://dl.next1code.ir/images/react/article2.webp",
+      "title": "Second Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Rayan Smith ",
+      "category": "UI Design",
+      "readingTime": "74"
+    },
+    {
+      "id": "3",
+      "image": "https://dl.next1code.ir/images/react/article3.webp",
+      "title": "Third Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Oliver Ortega",
+      "category": "Web Development",
+      "readingTime": "63"
+    },
+    {
+      "id": "4",
+      "image": "https://dl.next1code.ir/images/react/article4.webp",
+      "title": "Fourth Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Murphy Schwartz",
+      "category": "Web Development",
+      "readingTime": "84"
+    },
+    {
+      "id": "5",
+      "image": "https://dl.next1code.ir/images/react/article5.webp",
+      "title": "Fifth Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Adam McCall",
+      "category": "Artificial Intelligence",
+      "readingTime": "77"
+    },
+    {
+      "id": "6",
+      "image": "https://dl.next1code.ir/images/react/article6.webp",
+      "title": "Sixth Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Evelynn Terrell",
+      "category": "Web Development",
+      "readingTime": "72"
+    },
+    {
+      "id": "7",
+      "image": "https://dl.next1code.ir/images/react/article7.webp",
+      "title": "Seventh Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Leonardo Johns",
+      "category": "UI Design",
+      "readingTime": "81"
+    },
+    {
+      "id": "8",
+      "image": "https://dl.next1code.ir/images/react/article8.webp",
+      "title": "Eight Article",
+      "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "writer": "Ariana Williams",
+      "category": "Artificial Intelligence",
+      "readingTime": "67"
+    }
+  ]
+}
